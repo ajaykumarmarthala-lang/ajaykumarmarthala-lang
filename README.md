@@ -1,7 +1,6 @@
- 
-<h1 align="center">AJAY KUMAR</h1>
+# 👋 Hi, I'm Ajay Kumar
 
-<h3 align="center">Java Full Stack Developer | Curious Learner | Passionate Builder 🚀</h3>
+### 💻 Java Full Stack Developer | Curious Learner | Passionate Builder 🚀
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Developer;Spring+Boot+Backend+Developer;Full+Stack+Developer;Passionate+About+Learning+New+Things;Turning+Ideas+Into+Real+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
