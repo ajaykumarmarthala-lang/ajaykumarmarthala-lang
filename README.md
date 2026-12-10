@@ -1,8 +1,11 @@
-# 👋 Hi, I'm Ajay Kumar
+ 
+<h1 align="center">AJAY KUMAR</h1>
 
-### 💻 Java Full Stack Developer | Curious Learner | Passionate Builder
+<h3 align="center">Java Full Stack Developer | Curious Learner | Passionate Builder 🚀</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=false&vCenter=true&width=750&lines=Java+Developer;Spring+Boot+Backend+Developer;Full+Stack+Developer;Passionate+About+Learning+New+Things;Turning+Ideas+Into+Real+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+Developer;Spring+Boot+Backend+Developer;Full+Stack+Developer;Passionate+About+Learning+New+Things;Turning+Ideas+Into+Real+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
+</p>
 
 ---
 
@@ -30,8 +33,10 @@
 ### ⚙️ Backend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=spring,hibernate&theme=dark" />
 </p>
+
+**Technologies:** Spring Boot | Spring MVC | Spring Data JPA | Hibernate | JDBC | REST APIs
 
 ### 🎨 Frontend Development
 
@@ -48,7 +53,7 @@
 ### 🔧 Tools & Development Environment
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,eclipse,vscode,postman,maven&theme=dark" />
 </p>
 
 ---
