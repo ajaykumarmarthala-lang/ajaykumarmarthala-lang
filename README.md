@@ -40,7 +40,7 @@
 ### 🎨 Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,ts,angular,react" />
 </p>
 
 ### 🗄️ Database
